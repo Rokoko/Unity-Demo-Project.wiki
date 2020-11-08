@@ -28,7 +28,7 @@ https://assetstore.unity.com/packages/tools/animation/rokoko-live-98045
 
 Now open the Package Manager in Unity, then download and import the plugin. 
 
-picture
+![](https://github.com/Rokoko/Unity-Demo-Project/blob/rasmus-patch-1/Images/PliginInstall.PNG?raw=true)
 
 Inside Rokoko Studio, turn on the unity streaming and make sure the port is set to **14043**.
 
@@ -36,21 +36,21 @@ Inside Rokoko Studio, turn on the unity streaming and make sure the port is set 
 
 Then insert the Rokoko Actor Name from Studio into the MimeCharacter **Actor Script**
 
-pictures
+![](https://github.com/Rokoko/Unity-Demo-Project/blob/rasmus-patch-1/Images/ActorNameStudio.PNG?raw=true) ![](https://github.com/Rokoko/Unity-Demo-Project/blob/rasmus-patch-1/Images/ActorName.PNG?raw=true)
 
 Now when you click play, Rokoko Studio will stream body and face data to the Mime character. 
 
-Picture
+![](https://github.com/Rokoko/Unity-Demo-Project/blob/rasmus-patch-1/Images/streaming.PNG?raw=true)
 
 ---
 
-#### 3. Props and virtual camera
+### Props and virtual camera
 
 You may add any kind of 3D object in the scene and add the __*Prop*__ script on it.
 
 In the **Prop Name** field, type in the prop name from RokokStudio to override this prop with your custom one.
 
-Picture
+![](https://github.com/Rokoko/Unity-Demo-Project/blob/rasmus-patch-1/Images/Prop.PNG?raw=true)
 
 This 3d object will now follow the tracker transform, and you can then parent a camera under this empty, to create a simple Virtual Camera. 
 
