@@ -74,5 +74,16 @@ You may add any kind of 3D object in the scene and add the __*Prop*__ script on 
 * __MeshRenderer__ - Here you assign your face model's __*SkinnedMeshRenderer*__
 
 
+---
+
+## Virtual Camera Setup
+
+In Studio, connect to steamVR and add trackers. Assign one of these trackers to any prop. Now the tracker data is being streamed to Unity
+
+Inside Unity, while in play mode, you can now see your tracker inputs in the "Trackers" section, under the Virtual Production Receiver component.
+
+You can then create a gameObject (we use one called Tracker01 here), and set the ID you want in its "Virtual Production Tracker" component. Now this empty gameObject will follow the tracker transform, and you can then parent a camera under this empty, to create a simple Virtual Camera. 
+
+
 
 
